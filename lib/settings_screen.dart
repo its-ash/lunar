@@ -41,9 +41,7 @@ class SettingsScreen extends StatelessWidget {
           UiGap(UiSpace.lg),
           UiAppearanceSection(),
           UiGap(UiSpace.lg),
-          UiUpdateSection(storeId: 'moon-locator'),
-          UiGap(UiSpace.lg),
-          UiDeveloperSection(),
+          UiUpdateSection(storeId: 'lunar'),
         ],
       ),
     );
