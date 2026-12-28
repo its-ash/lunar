@@ -16,7 +16,7 @@ class MoonApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => const UiApp(
-        title: 'Lunar',
+        title: 'Moon Finder',
         home: Home(),
       );
 }

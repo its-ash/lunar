@@ -330,7 +330,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
             children: [
               MoonArt(size: 180, fraction: m.fraction, waxing: m.waxing, glow: 1),
               const SizedBox(height: 8),
-              Text('Lunar', style: t.headlineSmall?.copyWith(fontWeight: FontWeight.w700, color: Colors.white)),
+              Text('Moon Finder', style: t.headlineSmall?.copyWith(fontWeight: FontWeight.w700, color: Colors.white)),
               const SizedBox(height: 16),
               if (_locErr == null) ...[
                 const SizedBox.square(dimension: 22, child: CircularProgressIndicator(strokeWidth: 2.4)),

@@ -1,8 +1,8 @@
-# Lunar
+# Moon Finder
 
 Point your phone at the sky and find the moon. Slide through time to see when you can see it.
 
-**[Website](https://lunar.itsash.in)** · **[Download APK](https://github.com/its-ash/lunar/releases/latest/download/lunar.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://moon-finder.itsash.in)** · **[Download APK](https://github.com/its-ash/moon-finder/releases/latest/download/moon-finder.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -25,8 +25,8 @@ Permissions: **Camera** to show the sky, **Location** to compute the moon positi
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Lunar from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/lunar/releases/latest/download/lunar.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Moon Finder from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/moon-finder/releases/latest/download/moon-finder.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 7.0 or newer (Flutter's default minimum).
 
@@ -45,7 +45,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `lunar.apk`. Ash Store and the website pick up the new
+a GitHub release with `moon-finder.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout
@@ -62,7 +62,7 @@ lib/
   heading_tape.dart     compass strip
   timeline.dart         altitude chart
 assets/icon/            two-color pixel-art app icon (SVG sources + 1024 px PNGs)
-index.html              landing page (lunar.itsash.in)
+index.html              landing page (moon-finder.itsash.in)
 store.json              Ash Store manifest
 ```
 
